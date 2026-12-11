@@ -1,3 +1,3 @@
 - 👋 Olá, meu nome é José Lucas. Tenho 28 anos, trabalho como desenvolvedor full stack .NET e Java, também estudante da área de programação e desenvolvimento de softwares.
-- 👀 Eu tenho interesse em várias tecnologias, acredito que não exista tecnologia melhor, mas a que mais se adequa ao seu problema.
+- 💡 Eu tenho interesse em várias tecnologias, acredito que não exista tecnologia melhor, mas a que mais se adequa ao seu problema.
 - 📫 Você consegue me contatar pelo e-mail joselucas1298@gmail.com.
